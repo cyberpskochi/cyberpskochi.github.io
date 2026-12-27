@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cyberpskochi.sixthsense",
+      "sha256_cert_fingerprints": [
+        "2D:58:A7:36:BE:C8:3C:A8:B4:0D:09:32:CB:CD:D5:CC:B8:4A:BD:06:5A:D8:90:87:EC:E6:54:12:96:02:3D:87"
+      ]
+    }
+  }
+]
